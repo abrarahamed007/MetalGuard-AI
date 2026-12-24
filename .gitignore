@@ -1,0 +1,9 @@
+NEU-DET/
+app_backup.py
+app.py
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
