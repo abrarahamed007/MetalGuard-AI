@@ -57,3 +57,17 @@ Developed as an academic machine learning project.
 
 ## Author
 Abrar Ahamed
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](Screenshots/Dashboard1.png.png)
+
+### Defect Detection
+![Defect Detection](Screenshots/DefectDetection1.png.png)
+
+### Analytics
+![Analytics](Screenshots/Analytics1.png.png)
+
+### About Model
+![About Model](Screenshots/AboutModel1.png.png)
